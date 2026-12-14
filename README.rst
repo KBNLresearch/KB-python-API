@@ -1,3 +1,10 @@
+## Migration notice
+
+This repository has moved to Codeberg.
+
+<https://codeberg.org/KBNLresearch/KB-python-API>
+
+
 .. image:: https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Logo_Koninklijke_Bibliotheek_wordmark.svg/120px-Logo_Koninklijke_Bibliotheek_wordmark.svg.png
         :alt: Koninklijke Bibliotheek Logo
         :align: right
